@@ -1,0 +1,11 @@
+{
+  "lockfileVersion": 1,
+  "sources": [
+    {
+      "id": "osticket",
+      "first_seen": {
+        "1.18.5": "2026-12-02T18:03:42Z"
+      }
+    }
+  ]
+}
