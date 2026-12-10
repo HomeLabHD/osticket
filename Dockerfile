@@ -9,7 +9,7 @@
 FROM php:8.3.37-fpm-alpine
 
 # renovate: datasource=github-tags depName=osTicket/osTicket extractVersion=^v(?<version>\d+\.\d+\.\d+)$
-ARG OSTICKET_VERSION=1.18.4
+ARG OSTICKET_VERSION=1.18.5
 ARG OSTICKET_PLUGINS_VERSION=develop
 ARG PUID=1000
 ARG PGID=1000
