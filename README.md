@@ -39,7 +39,7 @@ A **rootless** container image for [osTicket](https://osticket.com/) — the ope
 
 Base Image:
 <!-- sf:contents-base:start -->
-[![php 8.3.37](https://img.shields.io/badge/php-8.3.37-0078D4?style=flat)](https://hub.docker.com/_/php)
+[![php 8.3.38](https://img.shields.io/badge/php-8.3.38-0078D4?style=flat)](https://hub.docker.com/_/php)
 <!-- sf:contents-base:end -->
 
 Packages (apk):
